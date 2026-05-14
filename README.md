@@ -8,7 +8,7 @@ margin inefficiencies, and regional performance gaps using Power BI and Excel.
 Power BI | Microsoft Excel
 
 ## Dashboard Preview
-![Dashboard Preview](dashboard_screenshot.png)
+![Dashboard Preview](Sales_dashboard_screenshot.png)
 
 ## Key Findings
 - East region has the lowest profit despite mid-level sales volume
